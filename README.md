@@ -1,24 +1,16 @@
-# NOME_REPO
+# Nereo FC 1.2 PCB
 
-> **Hai appena creato la repo da questo template? Fai questi passi, poi cancella questo riquadro.**
->
-> 1. Rinomina la repo nel formato `<rov>_<componente>_pcb` (es. `nereo_power_pcb`).
-> 2. Aggiungi il topic **`electronics`** (ingranaggio accanto ad "About"). I topic non vengono copiati dal template.
-> 3. *Settings → Pages → Deploy from a branch → main → /docs → Save*.
-> 4. Metti il progetto KiCad dentro `hardware/` (un solo `.kicad_pro`), con le librerie della scheda in `hardware/lib/local/`.
-> 5. Sostituisci `NOME_REPO`, `NOME_PROGETTO` e il link al firmware qui sotto. `NOME_PROGETTO` è il nome del file `.kicad_pro` senza estensione.
-> 6. Fai `git pull` prima di ogni modifica: dopo ogni push il bot aggiunge i render.
+Flight controller. Revisione 1.2
 
-Descrizione della scheda (ROV, funzione, microcontrollore, numero di layer).
-Firmware: [NOME_REPO_FIRMWARE](https://github.com/PoliTOcean/NOME_REPO_FIRMWARE)
+Firmware: [nereo_FC_firmware](https://github.com/PoliTOcean/nereo_FC_firmware)
 
-[![Interactive BOM](https://img.shields.io/badge/Interactive_BOM-open-1B7F3B)](https://politocean.github.io/NOME_REPO/)
+[![Interactive BOM](https://img.shields.io/badge/Interactive_BOM-open-1B7F3B)](https://politocean.github.io/nereo_FC1.2_pcb/)
 
 | Top | Bottom |
-|---|---|
-| ![Top](docs/img/NOME_PROGETTO-top.png) | ![Bottom](docs/img/NOME_PROGETTO-bottom.png) |
+| --- | --- |
+| ![Top](docs/img/Nereo_FC_1-2-top.png) | ![Bottom](docs/img/Nereo_FC_1-2-bottom.png) |
 
-![3D](docs/img/NOME_PROGETTO-3d.png)
+![3D](docs/img/Nereo_FC_1-2-3d.png)
 
 ## File di produzione
 
@@ -26,8 +18,8 @@ Gerber, forature e PDF dello schema si scaricano da **Actions → ultima run →
 
 ## Struttura
 
-~~~
+```text
 hardware/            progetto KiCad
 hardware/lib/local/  simboli, footprint e modelli 3D usati solo da questa scheda
 docs/                render e interactive BOM (generati dal bot, non modificare)
-~~~
+```
