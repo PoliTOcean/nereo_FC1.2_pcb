@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Nereo_FC_Power")(type "KiCad")(uri "${KIPRJMOD}/lib/local/Nereo_FC_Power.kicad_sym")(options "")(descr "Local 3.3 V symbol for the Nereo FC sheet hierarchy"))
+)
